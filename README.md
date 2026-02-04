@@ -1,4 +1,11 @@
-# TP final de Git
+<!-- Bienvenue dans le TP Final de git. Cette partie de l'exercice consiste en la présentation des différents membres de notre equipe. Il faut noter que sur le plan académique nous sommes tous des étudiants de CDWFS à l'institut unniversitaire de la cote.
+Chef de projet : Donkeng Caroline
+Collaborateur 1: NGOUNE Yann
+Collaborateur 2: PAMBE Grace de Dieu
+Collaborateur 3: WEPADJUE Hybrel
+
+ -->
+ # TP final de Git
 
 ## Explication du TP
 
@@ -37,9 +44,10 @@ Dans ce second exercice, vous allez modifier les lignes qui suivent dans le READ
 > Ce sont ces informations qui me permettront de vous noter, si vous ne vous présentez pas ici, je ne pourrais pas vous noter :)
 
 Noms des étudiants : 
-* LEFEBVRE Charles
-* MICHELIS Nathanyel
-* COMPAGNONI Florent
+* DONKENG Caroline
+* NGOUNE Yann
+* PAMBE Grace de Dieu
+* WEPADJUE Hybrel
 
 Date du jour : 28/01/2021
 
@@ -180,5 +188,6 @@ L'exercice **3** sera plus personnel car je noterai chaque collaborateur différ
 > Attention, étant donné que les exercices **1** et **2** sont très simples, je serai stricte sur le respect des bonnes pratiques pour les exercices **3** et **4**
 
 **Bon courage :)**
+
 
 
